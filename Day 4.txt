@@ -1,0 +1,1 @@
+"cd C:\Users echo >> file.txt cd .. dir " 
